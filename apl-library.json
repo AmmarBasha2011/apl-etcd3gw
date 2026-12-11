@@ -1,0 +1,20 @@
+{
+  "name": "etcd3gw",
+  "package": "etcd3gw",
+  "version": "1.0.0",
+  "title": "مكتبة etcd3gw للغة APL",
+  "description": "مكتبة etcd3gw للغة APL. كلمات عربية للغة APL تلف حزمة etcd3gw.",
+  "entry": "etcd3gw_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "etcd3gw"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "etcd3gw"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-etcd3gw"
+}
