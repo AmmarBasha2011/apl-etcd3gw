@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة etcd3gw للغة APL
 
 مكتبة etcd3gw للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `etcd3gw`.
